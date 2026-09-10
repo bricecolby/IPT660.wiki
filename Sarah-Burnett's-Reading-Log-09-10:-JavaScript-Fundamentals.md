@@ -1,0 +1,7 @@
+Resource: https://javascript.info/first-steps
+
+What it's about: This textbook chapter covers a bunch of fundamentals for JavaScript including code structure, the modern mode, variables, data types, etc. and gives examples throughout the book in code you can play on the page. It also assigns tasks to try at the end of each section.
+
+My Takeaway: I wasn't able to finish the whole chapter yet (though I intend to) and haven't been doing the tasks, but have been learning a lot of information about what basic things in code are, what they accomplish, and how to recognize them in code. It is definitely a firehose of information, and while I'm not sure I digested and comprehended everything, I have at least a greater familiarity with a lot of terms in coding and how they are used.
+
+Questions I have: How familiar do I need to be with each of these terms? Is recognition and understanding of basic guiding principles enough, or will I need to feel comfortable and confident building some of my own code to some extent? I'm not sure how far I'll be able to take it on my own, but I have a feeling letting AI do the heavy lifting is totally okay, as long as I understand what it is doing, and can better prompt it.
