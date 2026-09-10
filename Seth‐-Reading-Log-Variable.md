@@ -1,3 +1,4 @@
+Source: [[text](url)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Variables?)
 I learned that a variable is a way of storing information in a program so that the information can be used or changed later. I found the comparison of a variable to a container helpful because it made the concept easier to understand. The variable itself is not the value; rather, it provides a named place where a value can be stored.
 
 I also learned the difference between declaring, initializing, and updating a variable. In JavaScript, let can be used when I expect the value stored in a variable to change. For example, if I were keeping track of a student's score, the score could increase as the student completes different activities. In contrast, const is more appropriate when I do not intend to assign a different value later.
