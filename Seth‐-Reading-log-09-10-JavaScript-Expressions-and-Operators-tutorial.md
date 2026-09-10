@@ -14,7 +14,7 @@ I learned that the + operator can also be used with strings. Instead of adding n
 Another useful concept is the conditional or ternary operator. It uses three parts: a condition, a value if the condition is true, and another value if it is false. Its basic structure is condition ? value1 : value2. I see this as a shorter way of making a simple decision within a program. 
 One concept I especially want to remember is operator precedence. JavaScript does not simply calculate everything from left to right. Some operators have higher priority than others. For example, multiplication is evaluated before addition, but parentheses can be used to control the order of evaluation. 
 
-**My main takeaway for class**
+**My main takeaway**
 My biggest takeaway is that operators are what allow variables and values to actually do something in a program. Variables store information, but expressions and operators allow the program to calculate, compare, update, combine, and make decisions with that information.
 This helped me connect programming to systems thinking. In an eLearning or robotics system, a variable might store a student's score or a sensor reading, while operators determine what happens next based on that value.
 
