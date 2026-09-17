@@ -17,7 +17,6 @@
       "assignmentId": "string — unique within this module, e.g. \"a1\"",
       "title": "string",
       "instructions": "string — what the learner is asked to do",
-      "type": "string — e.g. \"written\", \"practice\", \"reflection\""
     }
   ],
   "quizBank": [
