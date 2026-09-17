@@ -1,0 +1,5 @@
+What is it about: This page explains how JavaScript can make decisions using conditional statements. It covers if, else, and else if, which allow different code to run depending on whether a condition is true or false.
+
+Key Takeaway: My biggest takeaway is that conditional statements allow a program to respond differently depending on the situation. I also learned that JavaScript converts values into “truthy” or “falsy” values when evaluating a condition, and that else if can be used when there are several possible conditions to check. That would be useful if there are several other answers students may submit that are true/false. 
+
+Question: When would it be better to use the ? ternary operator instead of a regular if/else statement? The ternary operator is shorter, but it seems like if/else would often be easier for me to read and understand, especially when there are multiple conditions.
