@@ -10,10 +10,12 @@ My Takeaway:
 3.	Map navigation
 4.	Add key elements
 5.	Iterate and test
+
 Tips
-•	Start simple
-•	Focus on usability
-•	Rough in real headlines rather than Lorem Ipsum
-•	Ask for feedback
+1.	Start simple
+2.	Focus on usability
+3.	Rough in real headlines rather than Lorem Ipsum
+4.	Ask for feedback
 
 Questions I have: I still don’t understand how to input the wireframe info to the vibe coding. I’m sure I will understand this as we work through the process.
+
